@@ -5,40 +5,46 @@ import { fileURLToPath } from 'node:url';
 import cookieParser from 'cookie-parser';
 import morgan from 'morgan';
 
-// Importar rutas de la aplicación
-import homeRouter from '#routes/index.js';
+// Importar las rutas de la aplicacion
+import { homeRouter, diagRouter } from '#routes/index.js';
 import usersRouter from '#routes/users.js';
 
-// Importando la función de configuración de Hbs
+// Importando la funcion de configuracion de Hbs
 import configureHandlebars from './lib/handlebars.js';
 
-// Importando la configuración de winston logger
+// Importando la configuracion de winston logger
 import logger from './lib/winston.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// Crear la aplicación express
+// Crear la aplicacion express
 logger.info('Creando backend');
 const app = express();
 
 // Configurar el motor de vistas con hbs
 configureHandlebars(app);
 
-// Configurar middlewares de la aplicación
+// Configurar middlewares de la aplicacion
 app.use(morgan('combined', { stream: logger.stream }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 
 if (process.env.NODE_ENV === 'production') {
-  logger.info('Creando servidor de Archivos Estáticos');
+  logger.info('Creando servidor de Archivos Estaticos');
   app.use(express.static(path.join(__dirname, '..', 'public')));
 }
 
-// Registramos las rutas de la aplicación
+// Registramos las rutas de la aplicacion
 logger.info('Registrando rutas');
 app.use('/', homeRouter);
+
+// Se enruta solo si estamos en modo dev
+if (process.env.NODE_ENV !== 'production') {
+  app.use('/', diagRouter);
+}
+
 app.use('/users', usersRouter);
 
 // Capturamos errores 404 y los enviamos al manejador de errores
