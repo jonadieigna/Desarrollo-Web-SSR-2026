@@ -1,14 +1,7 @@
-@import 'tailwindcss';
-
-body {
-  padding: 50px;
-  font:
-    14px 'Lucida Grande',
-    Helvetica,
-    Arial,
-    sans-serif;
-}
-
-h1 {
-  color: #00b7ff;
+@import "tailwindcss";
+/* Establece la fuente de las clases */
+@source "../../../server/views/**/*.hbs";
+/* Importa el plugin de DaisyUI */
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
 }
