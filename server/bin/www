@@ -1,55 +1,53 @@
-import express from 'express';
+import http from 'node:http';
+import app from '../app.js';
 import logger from '../lib/winston.js';
 
-const indexrouter = express.Router();
+const normalizePort = (val) => {
+  const port = Number.parseInt(val, 10);
 
-let counter = 0;
-const numbers = [];
+  if (Number.isNaN(port)) {
+    return val;
+  }
 
-/* GET home page. */
-indexrouter.get('/', (_req, res, _next) => {
-  counter += 1;
-  numbers.push(counter);
-  res.render('index', {
-    title: 'jonadieigna',
-    counter,
-    numbers,
-  });
-});
+  if (port >= 0) {
+    return port;
+  }
 
-// Rutas para prueba de logs
-indexrouter.get('/test-logs', (_req, res) => {
-  logger.error('Esto es un mensaje de ERROR - algo falló');
-  logger.warn('Esto es un mensaje de WARN - algo podría estar mal');
-  logger.info('Esto es un mensaje de INFO - operación exitosa');
-  logger.http('Esto es un mensaje de HTTP - petición recibida');
-  logger.debug('Esto es un mensaje de DEBUG - detalle de depuración');
+  return false;
+};
 
-  res.json({
-    message: 'Logs de prueba generados. Revisa la consola y los archivos en /logs',
-    files: [
-      'logs/app-YYYY-MM-DD.log -> DailyRotateFile (info+warn+error en JSON)',
-      'logs/app-readable.log -> Formato legible (info+warn+error)',
-      'logs/error.log -> Solo errores',
-    ],
-  });
-});
+const port = normalizePort(process.env.PORT || '3000');
+app.set('port', port);
 
-// Rutas de prueba para exceptions y rejections
-if (process.env.NODE_ENV !== 'production') {
-  indexrouter.get('/test-exception', (_req, res) => {
-    res.json({ message: 'Excepcion lanzada. Revisa logs/exceptions.log' });
-    setTimeout(() => {
-      throw new Error('Excepcion de prueba no capturada');
-    }, 100);
-  });
+const server = http.createServer(app);
 
-  indexrouter.get('/test-rejection', (_req, res) => {
-    res.json({
-      message: 'Promesa rechazada, revisa archivo logs/rejections.log',
-    });
-    Promise.reject(new Error('Promesa rechazada de prueba sin catch'));
-  });
-}
+const onError = (error) => {
+  if (error.syscall !== 'listen') {
+    throw error;
+  }
 
-export default indexrouter;
+  const bind = typeof port === 'string' ? `Pipe ${port}` : `Port ${port}`;
+
+  switch (error.code) {
+    case 'EACCES':
+      logger.error(`${bind} requires elevated privileges`);
+      process.exit(1);
+      break;
+    case 'EADDRINUSE':
+      logger.error(`${bind} is already in use`);
+      process.exit(1);
+      break;
+    default:
+      throw error;
+  }
+};
+
+const onListening = () => {
+  const addr = server.address();
+  const bind = typeof addr === 'string' ? `pipe ${addr}` : `port ${addr.port}`;
+  logger.info(`Listening on ${bind}`);
+};
+
+server.listen(port);
+server.on('error', onError);
+server.on('listening', onListening);

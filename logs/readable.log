@@ -1,0 +1,145 @@
+{
+  message: 'Creando backend',
+  level: 'info',
+  timestamp: '07-12-2026 05:09:21'
+}
+{
+  message: 'Creando backend',
+  level: 'info',
+  timestamp: '07-12-2026 05:15:28'
+}
+{
+  message: 'Registrando rutas',
+  level: 'info',
+  timestamp: '07-12-2026 05:15:28'
+}
+{
+  message: 'Listening on port 3000',
+  level: 'info',
+  timestamp: '07-12-2026 05:15:28'
+}
+{
+  message: 'Creando backend',
+  level: 'info',
+  timestamp: '07-12-2026 05:21:39'
+}
+{
+  message: 'Registrando rutas',
+  level: 'info',
+  timestamp: '07-12-2026 05:21:39'
+}
+{
+  message: 'Listening on port 3000',
+  level: 'info',
+  timestamp: '07-12-2026 05:21:39'
+}
+{
+  message: 'Creando backend',
+  level: 'info',
+  timestamp: '07-12-2026 05:44:58'
+}
+{
+  message: 'Registrando rutas',
+  level: 'info',
+  timestamp: '07-12-2026 05:44:58'
+}
+{
+  message: 'Listening on port 3000',
+  level: 'info',
+  timestamp: '07-12-2026 05:44:58'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:44 +0000] "GET / HTTP/1.1" 200 12399 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:44'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:45 +0000] "GET /favicon-32x32.png HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:45'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:46 +0000] "GET /assets/briefcase.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:46'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:46 +0000] "GET /assets/home.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:46'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:46 +0000] "GET /assets/list-bullet.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:46'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/plus.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/log-in.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/users.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/user-plus.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/information-circle.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /assets/log-out.svg HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:46:47 +0000] "GET /favicon-32x32.png HTTP/1.1" 404 13253 "http://127.0.0.1:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:46:47'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:47:07 +0000] "GET /users HTTP/1.1" 200 135 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:47:07'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:47:35 +0000] "GET /users/login HTTP/1.1" 200 45 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:47:35'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:48:08 +0000] "GET /users/logout HTTP/1.1" 200 46 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:48:08'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:48:34 +0000] "GET /users/register HTTP/1.1" 200 48 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:48:34'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:49:04 +0000] "GET /projects HTTP/1.1" 200 51 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:49:04'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:49:27 +0000] "GET /projects/create HTTP/1.1" 200 59 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:49:27'
+}
+{
+  message: '::ffff:127.0.0.1 - - [07/Dec/2026:05:49:55 +0000] "GET /about HTTP/1.1" 200 44 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"',
+  level: 'info',
+  timestamp: '07-12-2026 05:49:55'
+}

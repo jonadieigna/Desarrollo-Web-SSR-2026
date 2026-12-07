@@ -1,6 +1,6 @@
 import { engine } from 'express-handlebars';
 import path from 'node:path';
-import { registerViteHelper } from './vite.js';
+import { viteAssets } from './vite.js';
 
 export default function configureHandlebars(app) {
   app.engine(
@@ -11,7 +11,7 @@ export default function configureHandlebars(app) {
       layoutsDir: path.join(path.resolve(), 'server/views/layouts'),
       partialsDir: path.join(path.resolve(), 'server/views/partials'),
       helpers: {
-        viteAssets: registerViteHelper(),
+        viteAssets,
       },
     }),
   );

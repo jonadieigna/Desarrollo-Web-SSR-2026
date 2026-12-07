@@ -77,4 +77,11 @@ const logger = winston.createLogger({
   exitOnError: false,
 });
 
+// Stream para morgan
+logger.stream = {
+  write: (message) => {
+    logger.info(message.trim());
+  },
+};
+
 export default logger;

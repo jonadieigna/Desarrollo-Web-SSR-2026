@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": false,
+        "amount": 2
+    },
+    "auditLog": "/workspaces/Desarrollo-Web-SSR-2026/logs/.82f3c723454f60ed33a5023db8a5d0b3ed4c51bf-audit.json",
+    "files": [
+        {
+            "date": 1796619400070,
+            "name": "/workspaces/Desarrollo-Web-SSR-2026/logs/app-2026-12-07.log",
+            "hash": "a508a4d4b66a94a1221b98d830712305a0505af18834de3eda8f501432fc0290"
+        }
+    ],
+    "hashType": "sha256"
+}
